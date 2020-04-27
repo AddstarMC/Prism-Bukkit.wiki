@@ -1,0 +1,36 @@
+# Commands
+
+## Full Commands List
+- `/prism i` - Toggle the inspector wand.
+- `/prism (l|lookup) (params)` - Search the database.
+- `/prism tp (#|id:#)` - Teleport to a lookup result.
+- `/prism near` - Find all changes nearby.
+- `/prism pg (#|next|prev)` - Navigate lookup results.
+- `/prism params` - List parameter help.
+- `/prism actions` - List actions.
+- `/prism flags` - List possible applier flags.
+- `/prism (preview|pv) (rollback|rb) (params)` - Preview a rollback.
+- `/prism (preview|pv) (restore|rs) (params)` - Preview a restoration.
+- `/prism (preview|pv) apply` - Apply the last preview.
+- `/prism (preview|pv) cancel` - Cancel the last preview.
+- `/prism (rollback|rb) (params)` - Rollback changes.
+- `/prism (restore|rs) (params)` - Re-apply changes.
+- `/prism (w|wand) profile` - Toggle the profile wand.
+- `/prism (w|wand) rollback` - Toggle the rollback wand.
+- `/prism (w|wand) restore` - Toggle the restore wand.
+- `/prism (w|wand) off` - Disable current wand.
+- `/prism undo` - Undo a drain.
+- `/prism ex (r)` - Extinguish fires within a (r)adius.
+- `/prism drain (r)` - Drain water/lava within a (r)adius.
+- `/prism delete (params)` - Purge records based on (params). No defaults!
+- `/prism setmy wand mode (hand|item|block)` - Set your personal wand mode.
+- `/prism setmy wand item (item id)` - Set your personal wand item/block id:subid.
+- `/prism resetmy (wand)` - Reset your custom wand settings to server defaults.
+- `/prism (rp|report) queue` - Display statistics on current queues.
+- `/prism (rp|report) db` - Display basic database connection stats.
+- `/prism (rp|report) sum (blocks|actions) (params)` - Display summary reports for a player
+- `/prism about` - Show Prism credits.
+- `/prism ?` - Help.
+- `/prism recorder cancel` - Stops recorder. Use with caution.
+- `/prism recorder start` - Starts recorder if it's stopped
+- `/prism reload` - Reload config/language files.
