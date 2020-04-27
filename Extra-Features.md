@@ -3,7 +3,7 @@
 ## Reports
 Prism offers a limited set of reports on block and action data per player.
 
-`prism (rp|report) sum (blocks|actions) (player)`
+`/prism (rp|report) sum (blocks|actions) (player)`
 
 A summary report for blocks will list the total number of block break/place actions for the player, broken down by block.
 
