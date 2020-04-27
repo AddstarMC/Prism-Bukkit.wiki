@@ -4,10 +4,6 @@ Prism is a powerful, high performance grief management (rollbacks, restores, etc
 
 ***
 
-> **!! This is a work in progress and is not complete !!**
-
-***
-
 ### Information:
 * [[Features]]
 * [[Configuration and Installation]]
