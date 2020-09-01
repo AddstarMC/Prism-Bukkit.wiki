@@ -1,33 +1,52 @@
 # Installation
 
-**Warning some of the information below is outdated**
-
 Remember: Join our Discord channel if you need more help.
 #### How to Install
 - Place the Prism.jar file in your bukkit /plugins directory.
-- Start your server and an initial configuration file will be created.
-- At the very least, you must setup a database connection 
+- Start your server and an initial configuration file will be created.  You must let the server create the config file.  
+- At the very least, you must setup a database connection
 - read below if you need help with MySQL, or sqlite (no-install database).
 
 #### Get MySQL
-Make sure you have MySQL installed. Most of you likely do already, but some of you are new to MySQL.
+Make sure you have MySQL installed. Most of you likely do already, but some of you are new to MySQL.  You can use: 
+- Mysql 
+- Percona
+- Mariadb - 
 
 #### MYSQL
 ###### Step 1
-Make sure the database.mode config says "mysql". Every MySQL connection needs to have an address,
- a username, a password, and a database.
+Make sure the database.mode config says "mysql". The information you need:
+1. Hostname - defaults is `localhost`
+2. UserName - default is `prism`
+3. Password - default is `prism`
+4. Database Name - default is `prism`
+4. Port - default is `3306`
+
 ###### Step 2
-Enter your database hostname (the address to the mysql server, usually the default is 127.0.0.1 or 
-localhost. Enter the username/password for the server, defaults to root and an empty password.
+Modify  the file `config.yml` found in the `<server>/plugin/Prism/` directory.
+```yaml
+  mysql:
+    hostname: localhost  
+    username: prism
+    password: prism
+    databaseName: prism
+    prefix: prism_    ## you can change this if you use single database. 
+    port: '3306'
+    useNonStandardSql: true  ## you should change this if you use Mariadb to `false`  
+    database:
+      max-failures-before-wait: 5
+      actions-per-insert-batch: 300  
+      force-write-queue-on-shutdown: true
+```
 
 *If you setup your MySQL server yourself, you should know what the above information is. If you're 
 using a mysql server setup by someone else (like on a shared hosting service), they will provide
 you the information.*
 
-Make sure you have an empty database available - either use an existing database or create a new one. 
-The name isn't important, as long as you enter the database name into the config.
 ###### Step 3
 Start your server and look for any console errors saying that Prism can't connect to a database.
+
+If you have trouble run `/prism debug`  this will work even if the db connection fails.  Post the provided link to the discord server. Dont make an issue we will just close it. 
 
 #### Recommendations
 If you're concerned about disk space or if you have a busy server, we recommend leaving off
@@ -50,7 +69,7 @@ _Recommendation_:
 - Increase the pool connection limit if your remote mysql provider has a limit that will fit it. 
 - If you can spare a little more memory, increase the actions per batch so a mysql query sends more data
  during larger changes.
-#### Advanced Database Configurations
+##### Advanced Database Configurations
 
 We allow you to make some adjustments to how we connect and talk to a database - which is useful if
 you either have a remotely-hosted mysql server or want to increase performance because you have a local mysql server you control.
@@ -58,7 +77,7 @@ you either have a remotely-hosted mysql server or want to increase performance b
 Advanced database control is handled in a seperate configuration file 'hikari.properties'.  This allows for extreme tuning of the database connection.  Read more [here](https://github.com/brettwooldridge/HikariCP#configuration-knobs-baby) 
 
 This generally shouldn't need to be adjusted.
-#### Faster Event Logging
+##### Faster Event Logging
 Our defaults for the speed of event logging are set to sensible defaults with the medium-range servers
  average owners use. However, if you have more control over your server you can tweak Prism to record 
  events faster.
@@ -76,3 +95,17 @@ second.
 
 When the recorder checks the queue, it will empty the entire queue in batches, so either way the 
 queue will be emptied, this setting simply makes it check for newer actions more often.
+
+### Hooks
+Prism will use a couple of providers if they are made available.  
+1. WorldEdit
+
+> Prism can use world edit selections
+2. DripReporter
+
+> Provides a details metrics reporting to understand your server load better.  This is a local reporter. 
+3. Bstats
+
+> Prism reports usage to Bstats - you can turn this off if you wish.  It is anonymous and helps us decide on where needs the most work going forward.
+ 
+

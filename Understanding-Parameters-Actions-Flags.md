@@ -9,7 +9,7 @@ You can even define multiple arguments for most by separating them with a comma.
 Like `a:break,place`
 
 ## Parameter List
-- `a:[action]` - Like "block-break" (See below for full list). No default.
+- `a:[action]` - Like "block-break" (See below for full list). Default is now all.
 - `r:[radius]` - How many blocks near you the action happened, i.e. `r:20`. Default radius set in config.
 - `r:global` - Instructs Prism to not limit results to a location. Requires special configuration or permissions to be used for lookups/rollbacks/restores.
 - `r:we` - Uses a WorldEdit selection to limit all results - lookups/restores/rollbacks. Works for anything that supports the `r` parameter. Player must have WorldEdit selection permissions.
