@@ -1,36 +1,44 @@
 # Commands
 
 ## Full Commands List
-- `/prism i` - Toggle the inspector wand.
-- `/prism (l|lookup) (params)` - Search the database.
-- `/prism tp (#|id:#)` - Teleport to a lookup result.
-- `/prism near` - Find all changes nearby.
-- `/prism pg (#|next|prev)` - Navigate lookup results.
-- `/prism params` - List parameter help.
-- `/prism actions` - List actions.
-- `/prism flags` - List possible applier flags.
-- `/prism (preview|pv) (rollback|rb) (params)` - Preview a rollback.
-- `/prism (preview|pv) (restore|rs) (params)` - Preview a restoration.
-- `/prism (preview|pv) apply` - Apply the last preview.
-- `/prism (preview|pv) cancel` - Cancel the last preview.
-- `/prism (rollback|rb) (params)` - Rollback changes.
-- `/prism (restore|rs) (params)` - Re-apply changes.
-- `/prism (w|wand) profile` - Toggle the profile wand.
-- `/prism (w|wand) rollback` - Toggle the rollback wand.
-- `/prism (w|wand) restore` - Toggle the restore wand.
-- `/prism (w|wand) off` - Disable current wand.
-- `/prism undo` - Undo a drain.
-- `/prism ex (r)` - Extinguish fires within a (r)adius.
-- `/prism drain (r)` - Drain water/lava within a (r)adius.
-- `/prism delete (params)` - Purge records based on (params). No defaults!
-- `/prism setmy wand mode (hand|item|block)` - Set your personal wand mode.
-- `/prism setmy wand item (item id)` - Set your personal wand item/block id:subid.
-- `/prism resetmy (wand)` - Reset your custom wand settings to server defaults.
-- `/prism (rp|report) queue` - Display statistics on current queues.
-- `/prism (rp|report) db` - Display basic database connection stats.
-- `/prism (rp|report) sum (blocks|actions) (params)` - Display summary reports for a player
-- `/prism about` - Show Prism credits.
-- `/prism ?` - Help.
-- `/prism recorder cancel` - Stops recorder. Use with caution.
-- `/prism recorder start` - Starts recorder if it's stopped
-- `/prism reload` - Reload config/language files.
+All commands start with `/prism` or `/whatis`
+- `about` - Show Prism credits.
+- `?` or `help` - Help.
+- `flags` - List possible applier flags.
+- `params` - List parameter help.
+- `actions` - List actions.
+- `reload` - Reload config/language files.
+- `settings` - Adjust internal settings
+    - `batchsize` - adjust the batch size of recorder runs dynamically. 
+- `(l|lookup)` - Search the database.  This command requirees parameters as outlined in `params` [[Lookups-and-Inspector#Lookup]]
+- `i` `inspect` - Toggle the inspector wand.[[Lookups-and-Inspector#Inspector]]
+- `tp (#|id:#)` - Teleport to a lookup result. Follow it with the id of the prism result line.  [[Lookups-and-Inspector#Teleporting]]
+- `near` - Find all changes nearby. [[Lookups-and-Inspector#Near]]
+- `pg (#|next|prev)` - Navigate lookup results. [[Lookups-and-Inspector#Pagination]]
+- `pv` `preview` - Preview one of the following 
+    - `restore`|`rs` - Preview a restoration. Followed by  `params`
+    - `rollback` | `rb`- Preview a Rollback. - with `params`
+    - `apply` - Apply the last preview.
+    - `cancel` - Cancel the last preview.
+- `rollback` |`rb`  - Rollback changes. requires `params`
+- `restore`|`rs` - Re-apply changes.
+- `w` |`wand` - Toggle a wand.
+    - `profile` - Profile wand
+    - `rollback` - Toggle the _rollback_ wand.
+    - `restore` - Toggle the _restore_ wand.
+    - `off` - Disable current wand.
+- `undo` - Undo a drain. 
+- `ex (r)` - Extinguish fires within a (r)adius.
+- `drain (r)` - Drain water/lava within a (r)adius.
+- `delete (params)` - Purge records based on (params). No defaults!
+- `setmy` Set a personal preference 
+    -  `wand mode (hand|item|block)` - Set your personal wand mode.
+    - `wand item (item id)` - Set your personal wand item/block id:subid.
+- `resetmy wand` - Reset your custom wand settings to server defaults.
+- [`rp`|`report`] [[Extra-Features#Reports|Report]]
+    -`queue` - Display statistics on current queues.
+    - `db` - Display basic database connection stats.
+    -  `sum` (blocks|actions) (params)` - Display summary reports for a player
+- `recorder`
+    -`cancel` - Stops recorder. Use with caution.
+    - `start` - Starts recorder if it's stopped
