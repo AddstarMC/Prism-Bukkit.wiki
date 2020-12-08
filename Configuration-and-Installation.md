@@ -9,9 +9,14 @@ Remember: Join our Discord channel if you need more help.
 
 #### Get MySQL
 Make sure you have MySQL installed. Most of you likely do already, but some of you are new to MySQL.  You can use: 
-- Mysql 
-- Percona
-- Mariadb - 
+Ubuntu
+- Mysql - https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-20-04
+- Percona - https://www.percona.com/doc/percona-server/8.0/installation/apt_repo.html
+- Mariadb - https://www.digitalocean.com/community/tutorials/how-to-install-mariadb-on-ubuntu-20-04
+Windows (for the love of god please use a Linux server, but if you must here are the links
+- MySQL - https://dev.mysql.com/doc/refman/8.0/en/windows-installation.html
+- Percona - ***NOT SUPPORTED*** (because the Percona devs are smart)
+- MariabDB - https://mariadb.com/kb/en/installing-mariadb-msi-packages-on-windows/
 
 #### MYSQL
 ###### Step 1
