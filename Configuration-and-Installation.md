@@ -52,6 +52,8 @@ Modify  the file `config.yml` found in the `<server>/plugin/Prism/` directory.
 using a mysql server setup by someone else (like on a shared hosting service), they will provide
 you the information.*
 
+**!!IMPORTANT!!** If you receive an error saying `any_value does not exist`, you are probably using MariaDB. Please set `useNonStandardSql: false` in your config.
+
 ###### Step 3
 Start your server and look for any console errors saying that Prism can't connect to a database.
 
